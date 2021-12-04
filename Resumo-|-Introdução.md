@@ -1,4 +1,4 @@
-# `WideSmile`
+# WideSmile
 
 “Abstraia a complexidade, apenas faça.”
 
