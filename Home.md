@@ -3,8 +3,8 @@
 
 Ordem de leitura recomendada:
 
-Resumo 
-: Um resumo/introdução dos recursos e novidades mais atraentes da biblioteca. Excelente para quem não perder tempo lendo a API de uma biblioteca que talvez não vá utilizar.
+Resumo: 
+Um resumo/introdução dos recursos e novidades mais atraentes da biblioteca. Excelente para quem não perder tempo lendo a API de uma biblioteca que talvez não vá utilizar.
 
 Propriedades de comportamento
 : Essas são as propriedades que definem como a animação será executada, nossa biblioteca disponibiliza propriedades úteis e comumente utilizadas, mas também propriedades novas e muito poderosas.
