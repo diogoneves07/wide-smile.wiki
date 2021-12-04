@@ -1,6 +1,6 @@
 # Documentação
 
-A documentação é pequena, mas o suficiente para dominar todos os recursos da biblioteca e criar animações incríveis .Abaixo esta a ordem de leitura recomendada:
+A documentação é pequena, mas será o suficiente para dominar todos os recursos da biblioteca e criar animações incríveis. Abaixo esta a ordem de leitura recomendada:
 
 <dl>
 <dt><a href='https://github.com/diogoneves07/wide-smile/wiki/Resumo-|-Introdução'>Resumo</a></dt>
