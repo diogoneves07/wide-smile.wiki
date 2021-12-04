@@ -1,6 +1,8 @@
 
 # Documentação
 
+Ordem de leitura recomendada:
+
 Resumo 
 : Um resumo/introdução dos recursos e novidades mais atraentes da biblioteca. Excelente para quem não perder tempo lendo a API de uma biblioteca que talvez não vá utilizar.
 
