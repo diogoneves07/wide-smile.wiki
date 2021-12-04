@@ -1,16 +1,15 @@
+
 # Documentação
 
 Ordem de leitura recomendada:
 
-[Resumo](https://github.com/diogoneves07/wide-smile/wiki/Resumo-%7C-Introdu%C3%A7%C3%A3o):
-Um resumo/introdução dos recursos e novidades mais atraentes da biblioteca. Excelente para quem não perder tempo lendo a API de uma biblioteca que talvez não vá utilizar.
+[Resumo](https://github.com/diogoneves07/wide-smile/wiki/Resumo-%7C-Introdu%C3%A7%C3%A3o)
+: Um resumo/introdução dos recursos e novidades mais atraentes da biblioteca. Excelente para quem não perder tempo lendo a API de uma biblioteca que talvez não vá utilizar.
 
-[Propriedades de comportamento
-](https://github.com/diogoneves07/wide-smile/wiki/Propriedades-de-comportamento):
-Essas são as propriedades que definem como a animação será executada, nossa biblioteca disponibiliza propriedades úteis e comumente utilizadas, mas também propriedades novas e muito poderosas.
+[Propriedades de comportamento](https://github.com/diogoneves07/wide-smile/wiki/Propriedades-de-comportamento) 
+ : Essas são as propriedades que definem como a animação será executada, nossa biblioteca disponibiliza propriedades úteis e comumente utilizadas, mas também propriedades novas e muito poderosas.
 
 [Propriedades e valores animáveis](https://github.com/diogoneves07/wide-smile/wiki/Propriedades-e-valores-anim%C3%A1veis)
-
 : Veja como utilizar as propriedades e os valores destinados a elas.
 
 [Easings Functions](https://github.com/diogoneves07/wide-smile/wiki/Easings-functions)
