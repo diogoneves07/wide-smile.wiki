@@ -35,7 +35,7 @@ Aprenda a estrutura suas animações, verá que é
 extremamente simples criar múltiplas e diversas animações com
 pouquíssimo código.
 </dd>
-<dt><a href='https://github.com/diogoneves07/wide-smile/wiki/Escalonamento—Stagger'>Escalonamento/stagger</a></dt>
+<dt><a href='https://github.com/diogoneves07/wide-smile/wiki/Escalonamento-%7C-Stagger'>Escalonamento/stagger</a></dt>
 <dd>
 Um dos recursos mais utilizados em animações é o
 escalonamento que é capaz de criar animações incríveis
