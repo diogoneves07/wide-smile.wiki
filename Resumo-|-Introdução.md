@@ -33,7 +33,7 @@ yarn add wide-smile
 Importando via módulo:
 
 ```javascript
-import wS from './wide-smile/';
+import wS from 'wide-smile';
 ```
 
 ### CommonJS
