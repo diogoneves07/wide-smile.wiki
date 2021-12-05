@@ -41,7 +41,7 @@ import wS from 'wide-smile';
 Exigi-lo como você faria com qualquer outro módulo:
 
 ```javascript
-const wS = require('wS');
+const wS = require('wide-smile');
 ```
 
 ### `<script>`
