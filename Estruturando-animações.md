@@ -181,7 +181,7 @@ performer({
 
 O método _`to()`_ faz com que as propriedades e seus valores da declaração de animação anterior a ele seja tratado como os valores inicias e, as propriedades e valores que forem definidos nele seja os valores a serem alcançados durante a animação.
 
-> É remendado o uso deste método imediatamente após a declaração de animação a qual ele será aplicado.
+> É recomendado o uso deste método imediatamente após a declaração de animação a qual ele será aplicado.
 
 ###### Atalhos de uso
 
