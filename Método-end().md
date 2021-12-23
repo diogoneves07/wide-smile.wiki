@@ -1,6 +1,6 @@
 ## Método end()
 
-Salta todos os valores das propriedades da animação para o seu momento de conclusão.
+Avança todos os valores das propriedades da animação para o seu momento de conclusão.
 
 ### Exemplo de código
 
