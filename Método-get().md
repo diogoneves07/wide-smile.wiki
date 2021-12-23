@@ -2,7 +2,7 @@
 
 Obtém o valor atual de uma determinada propriedade usada na animação.
 
-### Parâmetros 1
+### Parâmetros 
 
 <dl>
   <dt><code>propertyName</code></dt>
