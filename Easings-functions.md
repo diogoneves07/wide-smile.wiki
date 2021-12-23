@@ -1,14 +1,14 @@
 ## Easings functions
 
-A seguir esta todos as função easings que a biblioteca dispõe de forma built-in.
+A seguir esta todas as funções easings que a biblioteca dispõe de forma built-in.
 
 ### Penner's functions
 
 Built-in [Robert Penner's easing functions](http://robertpenner.com/easing/).
 
-Veja as atenuações em ação [easings.net](https://easings.net).
+Observe as atenuações em ação [easings.net](https://easings.net).
 
-easings :
+easings:
 
 | in               | out               | in-out              | out-in              |
 | ---------------- | ----------------- | ------------------- | ------------------- |
