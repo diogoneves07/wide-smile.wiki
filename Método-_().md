@@ -1,6 +1,6 @@
 ## Método \_()
 
-Comece executar a animação após a conclusão da outra.
+Comece executar a animação após a conclusão da anterior.
 
 ### Descrição
 
