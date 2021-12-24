@@ -1,8 +1,6 @@
 <img src='https://github.com/diogoneves07/wide-smile/blob/main/other/img/small-wide-smile.png' alt='WideSmile - logo' width='380px' />
 
-# Documentação
-
-A documentação é pequena, mas será o suficiente para dominar a biblioteca e criar animações incríveis. Abaixo esta a ordem de leitura recomendada:
+# Guia de navegação
 
 - [Introdução](https://github.com/diogoneves07/wide-smile/wiki/Resumo-%7C-Introdu%C3%A7%C3%A3o/)
 
