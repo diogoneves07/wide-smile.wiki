@@ -1,6 +1,6 @@
 ## Método load()
 
-Carrega cada animação criada anterior a chamada desse método e as deixa pronta para ser executada.
+Envia cada animação criada anterior a chamada desse método para a fila de carregamento.
 
 ### Exemplo de código
 
