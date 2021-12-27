@@ -103,13 +103,13 @@ Escalonamento / Stagger
 Os métodos que serão apresentados a seguir podem ser usados de duas formas:
 
 ```javascript
-performer.method;
+performer.method();
 ```
 
 Ou
 
 ```javascript
-creator.method;
+creator.method();
 ```
 
 Entretanto, há diferenças em seus efeitos colaterais:
