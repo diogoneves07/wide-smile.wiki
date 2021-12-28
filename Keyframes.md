@@ -43,6 +43,8 @@ const performer = wS('span')([
 
 #### Propriedade _
 
+> Esta propriedade só está disponível a partir da versão `0.1.2`.
+
 Para espaçar os quadros podemos fazer o uso da propriedade `_` dentro dos objetos no _`array`_ keyframes, o valor pode ser um número de `0` a `100` ou um _`array`_ de números:
 
 ```javascript
