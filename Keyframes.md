@@ -41,7 +41,7 @@ const performer = wS('span')([
 ]);
 ```
 
-#### Propriedade offset
+#### Propriedade _
 
 Para espaçar os quadros podemos fazer o uso da propriedade `_` dentro dos objetos no _`array`_ keyframes, o valor pode ser um número de `0` a `100` ou um _`array`_ de números:
 
