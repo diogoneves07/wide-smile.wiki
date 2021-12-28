@@ -28,6 +28,8 @@ const performer = wS('span')('backgroundColor', [
 
 ### Espaçamento dos quadros
 
+#### Propriedade offset
+
 Para espaçar os quadros podemos fazer o uso da propriedade `offset` dentro dos objetos no _`array`_ keyframes, o valor pode ser um número de `0` a `1` ou um _`array`_ de números:
 
 ```javascript
@@ -39,6 +41,20 @@ const performer = wS('span')([
 ]);
 ```
 
-Os quadros-chave sem a propriedade `offset` serão espaçados uniformemente entre os quadros adjacentes.
+#### Propriedade offset
 
-> Se não houver nenhuma propriedade `offset`, os _keyframes_ serão espaçados de acordo com sua posição.
+Para espaçar os quadros podemos fazer o uso da propriedade `_` dentro dos objetos no _`array`_ keyframes, o valor pode ser um número de `0` a `100` ou um _`array`_ de números:
+
+```javascript
+const performer = wS('span')([
+  { backgroundColor: 'red' },
+  { 0: 'green', _: 50 },
+  { 0: 'green', 1: [0.8, 1] },
+  { 0: 'blue' },
+]);
+```
+
+
+Os quadros-chave sem a propriedade `offset`ou `_` serão espaçados uniformemente entre os quadros adjacentes.
+
+> Se não houver nenhuma propriedade `offset` ou `_`, os _keyframes_ serão espaçados de acordo com sua posição.
