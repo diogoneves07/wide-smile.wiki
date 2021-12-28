@@ -36,7 +36,7 @@ Para espaçar os quadros podemos fazer o uso da propriedade `offset` dentro dos 
 const performer = wS('span')([
   { backgroundColor: 'red' },
   { 0: 'green', offset: 0.5 },
-  { 0: 'green', 1: [0.8, 1] },
+  { 0: 'green', offset: [0.8, 1] },
   { 0: 'blue' },
 ]);
 ```
@@ -49,7 +49,7 @@ Para espaçar os quadros podemos fazer o uso da propriedade `_` dentro dos objet
 const performer = wS('span')([
   { backgroundColor: 'red' },
   { 0: 'green', _: 50 },
-  { 0: 'green', 1: [0.8, 1] },
+  { 0: 'green', _: [80, 100] },
   { 0: 'blue' },
 ]);
 ```
