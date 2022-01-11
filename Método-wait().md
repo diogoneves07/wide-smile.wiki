@@ -1,6 +1,8 @@
-## Método wait()
+## Método wait() 
 
 Faz com que as animações posteriores a este, esperem a animação anterior alcançar um determinado tempo em execução antes de executarem.
+
+> Disponível  a partir da versão `0.1.4`.
 
 ### Parâmetros
 
