@@ -26,6 +26,8 @@ A documentação é pequena, mas será o suficiente para dominar a biblioteca e 
 
 - [after()](<https://github.com/diogoneves07/wide-smile/wiki/M%C3%A9todo-after()>)
 
+- [wait()](<https://github.com/diogoneves07/wide-smile/wiki/M%C3%A9todo-wait()>)
+
 - [cycle()](<https://github.com/diogoneves07/wide-smile/wiki/M%C3%A9todo-cycle()>)
 
 - [Método to()](<https://github.com/diogoneves07/wide-smile/wiki/M%C3%A9todo-to()>)
