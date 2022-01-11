@@ -25,9 +25,7 @@ Faz com que as animações posteriores a este, esperem a animação anterior alc
 
 Este método informa a biblioteca que as animações criadas de forma imediata após a chamada dele, devem espera que a animação anterior alcance um determinado tempo em execução antes de executarem.
 
-#### Nota
-
-Para saber o tempo em que uma animação ficará em execução basta multiplicar a duração da animação pela quantidade de interações.
+> Para saber o tempo em que uma animação ficará em execução basta multiplicar a duração da animação pela quantidade de interações.
 
 #### Exemplo de código
 
